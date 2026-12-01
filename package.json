@@ -1,0 +1,11 @@
+{
+  "name": "anyrobert.github.io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "images": "node scripts/build-images.mjs"
+  },
+  "devDependencies": {
+    "sharp": "0.34.4"
+  }
+}

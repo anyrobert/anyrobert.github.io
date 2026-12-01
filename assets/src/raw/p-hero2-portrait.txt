@@ -1,0 +1,5 @@
+Generate ONE image with your image tool and save it as a PNG file in the current directory named grok-hero2-portrait.png. Aspect ratio 9:19.5 portrait (phone wallpaper), as high resolution as the tool allows. Do not ask questions, do not generate more than one image.
+
+Subject: original character (not any existing anime/manga character): a young male software developer, messy dark hair falling over his eyes, chin resting on interlaced fingers, eyes half visible under the hair, a laptop screen below him rendered as a single glowing cream block lighting his face from below. Tight vertical close-up: eyes in the upper third, hands in the middle, the glowing screen at the bottom.
+
+Style: inverted ink sketch — loose expressive gestural brush lines in cream/off-white on a pure black background, sparse dark-gray wash, high contrast, monochrome, rough unfinished strokes, no screentone, no color, no text, no signature, no watermark.

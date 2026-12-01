@@ -1,0 +1,5 @@
+Generate ONE image with your image tool and save it as a PNG file in the current directory named g2-street.png. Aspect ratio 16:9 landscape, as high resolution as the tool allows. Do not ask questions, do not generate more than one image.
+
+Subject: a quiet Japanese residential street in late afternoon seen from the middle of the road, telephone poles and sagging power lines receding into the distance on the left and right, two street lamps, low houses and a few trees, a few leaves drifting. The upper-left quarter of the frame is mostly empty pale sky (reserved for a title). No people, no cars.
+
+Style: loose expressive ink-brush manga sketch, gestural black ink strokes on off-white paper, soft flat gray wash, very little ink splatter, calm and quiet mood, monochrome, line weight variation, no screentone, no color, no people, no text, no signature, no watermark.

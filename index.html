@@ -1,65 +1,194 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Primary Meta Tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>anyrobert | web dev</title>
-    <meta name="title" content="anyrobert | web dev" />
     <meta name="description" content="fullstack, brazilian dev" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark" />
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://anyrobert.github.io/" />
     <meta property="og:title" content="anyrobert | web dev" />
     <meta property="og:description" content="fullstack, brazilian dev" />
-    <meta
-      property="og:image"
-      content="https://anyrobert.github.io/assets/photo-bg.jpg"
-    />
+    <meta property="og:image" content="https://anyrobert.github.io/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="anyrobert | web dev" />
+    <meta name="twitter:description" content="fullstack, brazilian dev" />
+    <meta name="twitter:image" content="https://anyrobert.github.io/assets/og.jpg" />
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://anyrobert.github.io/" />
-    <meta property="twitter:title" content="anyrobert | web dev" />
-    <meta property="twitter:description" content="fullstack, brazilian dev" />
-    <meta
-      property="twitter:image"
-      content="https://anyrobert.github.io/assets/photo-bg.jpg"
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23f4f1ea'/%3E%3Cpath d='M9 12h14M13 16h10M9 20h14' stroke='%23141414' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E"
     />
-
+    <link rel="preload" href="assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      fetchpriority="high"
+      media="(max-aspect-ratio: 3/4)"
+      imagesrcset="assets/img/scene-ink-p-640.avif 640w, assets/img/scene-ink-p-960.avif 960w, assets/img/scene-ink-p-1280.avif 1280w"
+      imagesizes="(max-aspect-ratio: 6/13) 46.15vh, 100vw"
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      fetchpriority="high"
+      media="not all and (max-aspect-ratio: 3/4)"
+      imagesrcset="assets/img/scene-ink-640.avif 640w, assets/img/scene-ink-960.avif 960w, assets/img/scene-ink-1280.avif 1280w, assets/img/scene-ink-1920.avif 1920w, assets/img/scene-ink-2560.avif 2560w"
+      imagesizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+    />
     <link rel="stylesheet" href="style.css" />
+    <script src="index.js" defer></script>
   </head>
-  <body data-nav="false">
-    <div class="articles">
-      <article></article>
-      <article></article>
+  <body>
+    <div class="app" id="app" data-nav="closed">
+      <main class="sheet" id="sheet">
+        <div class="strip" id="strip" role="region" tabindex="0" aria-label="Scenes" aria-roledescription="carousel">
+          <section class="scene scene--paper" style="--tint: #f4f1ea" role="group" aria-roledescription="slide" aria-label="1 of 2">
+            <picture>
+              <source
+                media="(max-aspect-ratio: 3/4)"
+                type="image/avif"
+                srcset="assets/img/scene-ink-p-640.avif 640w, assets/img/scene-ink-p-960.avif 960w, assets/img/scene-ink-p-1280.avif 1280w"
+                sizes="(max-aspect-ratio: 6/13) 46.15vh, 100vw"
+              />
+              <source
+                media="(max-aspect-ratio: 3/4)"
+                type="image/webp"
+                srcset="assets/img/scene-ink-p-640.webp 640w, assets/img/scene-ink-p-960.webp 960w, assets/img/scene-ink-p-1280.webp 1280w"
+                sizes="(max-aspect-ratio: 6/13) 46.15vh, 100vw"
+              />
+              <source
+                type="image/avif"
+                srcset="assets/img/scene-ink-640.avif 640w, assets/img/scene-ink-960.avif 960w, assets/img/scene-ink-1280.avif 1280w, assets/img/scene-ink-1920.avif 1920w, assets/img/scene-ink-2560.avif 2560w"
+                sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+              />
+              <source
+                type="image/webp"
+                srcset="assets/img/scene-ink-640.webp 640w, assets/img/scene-ink-960.webp 960w, assets/img/scene-ink-1280.webp 1280w, assets/img/scene-ink-1920.webp 1920w, assets/img/scene-ink-2560.webp 2560w"
+                sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+              />
+              <img
+                src="assets/img/scene-ink-1280.jpg"
+                srcset="assets/img/scene-ink-640.jpg 640w, assets/img/scene-ink-960.jpg 960w, assets/img/scene-ink-1280.jpg 1280w, assets/img/scene-ink-1920.jpg 1920w, assets/img/scene-ink-2560.jpg 2560w"
+                sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+                width="2560"
+                height="1440"
+                alt=""
+                fetchpriority="high"
+                decoding="async"
+                draggable="false"
+              />
+            </picture>
+            <div class="intro">
+              <h1>anyrobert</h1>
+              <p>fullstack, brazilian dev</p>
+            </div>
+          </section>
+
+          <section class="scene" style="--tint: #080808" role="group" aria-roledescription="slide" aria-label="2 of 2">
+            <picture>
+              <source
+                media="(max-aspect-ratio: 3/4)"
+                type="image/avif"
+                srcset="assets/img/scene-night-p-640.avif 640w, assets/img/scene-night-p-960.avif 960w, assets/img/scene-night-p-1280.avif 1280w"
+                sizes="(max-aspect-ratio: 6/13) 46.15vh, 100vw"
+              />
+              <source
+                media="(max-aspect-ratio: 3/4)"
+                type="image/webp"
+                srcset="assets/img/scene-night-p-640.webp 640w, assets/img/scene-night-p-960.webp 960w, assets/img/scene-night-p-1280.webp 1280w"
+                sizes="(max-aspect-ratio: 6/13) 46.15vh, 100vw"
+              />
+              <source
+                type="image/avif"
+                srcset="assets/img/scene-night-640.avif 640w, assets/img/scene-night-960.avif 960w, assets/img/scene-night-1280.avif 1280w, assets/img/scene-night-1920.avif 1920w, assets/img/scene-night-2560.avif 2560w"
+                sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+              />
+              <source
+                type="image/webp"
+                srcset="assets/img/scene-night-640.webp 640w, assets/img/scene-night-960.webp 960w, assets/img/scene-night-1280.webp 1280w, assets/img/scene-night-1920.webp 1920w, assets/img/scene-night-2560.webp 2560w"
+                sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+              />
+              <img
+                src="assets/img/scene-night-1280.jpg"
+                srcset="assets/img/scene-night-640.jpg 640w, assets/img/scene-night-960.jpg 960w, assets/img/scene-night-1280.jpg 1280w, assets/img/scene-night-1920.jpg 1920w, assets/img/scene-night-2560.jpg 2560w"
+                sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+                width="2560"
+                height="1440"
+                alt=""
+                loading="lazy"
+                decoding="async"
+                draggable="false"
+              />
+            </picture>
+          </section>
+        </div>
+
+        <div class="dots" id="dots">
+          <button type="button" aria-label="Scene 1" aria-current="true"></button>
+          <button type="button" aria-label="Scene 2"></button>
+        </div>
+      </main>
+
+      <button class="fab" id="fab" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Site">
+        <ul class="cards" id="cards">
+          <li>
+            <a class="card" href="/">
+              <span class="card-label">Home</span>
+              <span class="card-media">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/card-home-400.avif 400w, assets/img/card-home-800.avif 800w" sizes="20rem" />
+                  <source type="image/webp" srcset="assets/img/card-home-400.webp 400w, assets/img/card-home-800.webp 800w" sizes="20rem" />
+                  <img
+                    src="assets/img/card-home-400.jpg"
+                    srcset="assets/img/card-home-400.jpg 400w, assets/img/card-home-800.jpg 800w"
+                    sizes="20rem"
+                    width="800"
+                    height="450"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    draggable="false"
+                  />
+                </picture>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="/blog">
+              <span class="card-label">Blog</span>
+              <span class="card-media">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/card-blog-400.avif 400w, assets/img/card-blog-800.avif 800w" sizes="20rem" />
+                  <source type="image/webp" srcset="assets/img/card-blog-400.webp 400w, assets/img/card-blog-800.webp 800w" sizes="20rem" />
+                  <img
+                    src="assets/img/card-blog-400.jpg"
+                    srcset="assets/img/card-blog-400.jpg 400w, assets/img/card-blog-800.jpg 800w"
+                    sizes="20rem"
+                    width="800"
+                    height="450"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    draggable="false"
+                  />
+                </picture>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </nav>
     </div>
-    <nav id="nav">
-      <div id="nav-links">
-        <a href="/" class="nav-link">
-          <h2 class="nav-link-label rubik-font">Home</h2>
-          <img src="./assets/photo-1.jpeg" alt="image" class="nav-link-image" />
-        </a>
-
-        <a href="/blog" class="nav-link">
-          <h2 class="nav-link-label rubik-font">Blog</h2>
-          <img src="./assets/photo-2.jpg" alt="image" class="nav-link-image" />
-        </a>
-      </div>
-    </nav>
-
-    <button id="nav-toggle" type="button" onclick="toggleNav()">
-      <i class="open fa-solid fa-bars-staggered"></i>
-      <i class="close fa-solid fa-times"></i>
-    </button>
-
-    <script src="./index.js"></script>
-
-    <script
-      src="https://kit.fontawesome.com/d45d3b7409.js"
-      crossorigin="anonymous"
-    ></script>
   </body>
 </html>

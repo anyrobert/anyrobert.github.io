@@ -1,0 +1,5 @@
+Generate ONE image with your image tool and save it as a PNG file in the current directory named g2-street-p.png. Aspect ratio 9:19.5 portrait (phone wallpaper), as high resolution as the tool allows. Do not ask questions, do not generate more than one image.
+
+Subject: a quiet Japanese residential street seen from the middle of the road, vertical composition: a tall telephone pole with sagging power lines crossing the sky, low houses and a street lamp in the lower half, the road narrowing into the distance. The top third is mostly empty pale sky with only a few thin wires (reserved for a title). No people, no cars.
+
+Style: loose expressive ink-brush manga sketch, gestural black ink strokes on off-white paper, soft flat gray wash, very little ink splatter, calm and quiet mood, monochrome, line weight variation, no screentone, no color, no people, no text, no signature, no watermark.

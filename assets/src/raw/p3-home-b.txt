@@ -1,0 +1,5 @@
+Generate ONE image with your image tool and save it as a PNG file in the current directory named g3-home-b.png. Aspect ratio 16:9 landscape, as high resolution as the tool allows. Do not ask questions, do not generate more than one image.
+
+Subject: the front of a small Japanese house at dusk on a quiet street, one warm lit window, a bicycle leaning on the wall, a potted plant by the door, telephone pole with power lines overhead. Feels like coming home.
+
+Style: loose expressive ink-brush sketch, gestural black ink lines on off-white paper, soft flat gray wash shading, a touch of warm lamp glow as the only soft accent, very little ink splatter, calm cozy nostalgic mood like a slice-of-life anime background, monochrome, line weight variation, the subject fills most of the frame (it will be shown small, as a menu card), no people, no text, no signature, no watermark.

@@ -1,0 +1,5 @@
+Generate ONE image with your image tool and save it as a PNG file in the current directory named grok-hero2-landscape.png. Aspect ratio 16:9 landscape, as high resolution as the tool allows. Do not ask questions, do not generate more than one image.
+
+Subject: original character (not any existing anime/manga character): a young male software developer, messy dark hair falling over his eyes, seen from the side at night sitting at a desk, chin resting on interlaced fingers, the laptop screen in front of him rendered as a single glowing cream block lighting his face. Subject on the right third; the left two-thirds is an open window showing a dark city skyline with power lines and a few lit windows.
+
+Style: inverted ink sketch — loose expressive gestural brush lines in cream/off-white on a pure black background, sparse dark-gray wash, high contrast, monochrome, rough unfinished strokes, no screentone, no color, no text, no signature, no watermark.
