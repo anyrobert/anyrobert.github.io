@@ -92,7 +92,7 @@
             </div>
           </section>
 
-          <section class="scene" style="--tint: #080808" role="group" aria-roledescription="slide" aria-label="2 of 2">
+          <section class="scene scene--paper" style="--tint: #f4f1ea" role="group" aria-roledescription="slide" aria-label="2 of 2">
             <picture>
               <source
                 media="(max-aspect-ratio: 3/4)"
@@ -142,51 +142,9 @@
       </button>
 
       <nav class="menu" id="menu" aria-label="Site">
-        <ul class="cards" id="cards">
-          <li>
-            <a class="card" href="/">
-              <span class="card-label">Home</span>
-              <span class="card-media">
-                <picture>
-                  <source type="image/avif" srcset="assets/img/card-home-400.avif 400w, assets/img/card-home-800.avif 800w" sizes="20rem" />
-                  <source type="image/webp" srcset="assets/img/card-home-400.webp 400w, assets/img/card-home-800.webp 800w" sizes="20rem" />
-                  <img
-                    src="assets/img/card-home-400.jpg"
-                    srcset="assets/img/card-home-400.jpg 400w, assets/img/card-home-800.jpg 800w"
-                    sizes="20rem"
-                    width="800"
-                    height="450"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                    draggable="false"
-                  />
-                </picture>
-              </span>
-            </a>
-          </li>
-          <li>
-            <a class="card" href="/blog">
-              <span class="card-label">Blog</span>
-              <span class="card-media">
-                <picture>
-                  <source type="image/avif" srcset="assets/img/card-blog-400.avif 400w, assets/img/card-blog-800.avif 800w" sizes="20rem" />
-                  <source type="image/webp" srcset="assets/img/card-blog-400.webp 400w, assets/img/card-blog-800.webp 800w" sizes="20rem" />
-                  <img
-                    src="assets/img/card-blog-400.jpg"
-                    srcset="assets/img/card-blog-400.jpg 400w, assets/img/card-blog-800.jpg 800w"
-                    sizes="20rem"
-                    width="800"
-                    height="450"
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                    draggable="false"
-                  />
-                </picture>
-              </span>
-            </a>
-          </li>
+        <ul class="links" id="links">
+          <li><a class="link" href="/" aria-current="page">Home</a></li>
+          <li><a class="link" href="/blog">Blog</a></li>
         </ul>
       </nav>
     </div>

@@ -1,5 +1,0 @@
-Generate ONE image with your image tool and save it as a PNG file in the current directory named g3-blog-b.png. Aspect ratio 16:9 landscape, as high resolution as the tool allows. Do not ask questions, do not generate more than one image.
-
-Subject: a writer's desk at night under a warm desk lamp: an open notebook with scribbled lines (not readable), crumpled paper balls, a stack of books, a mug with pens, a small plant, and a cat sitting on the books watching the pen.
-
-Style: loose expressive ink-brush sketch, gestural black ink lines on off-white paper, soft flat gray wash shading, a touch of warm lamp glow as the only soft accent, very little ink splatter, calm cozy nostalgic mood like a slice-of-life anime background, monochrome, line weight variation, the subject fills most of the frame (it will be shown small, as a menu card), no people, no text, no signature, no watermark.

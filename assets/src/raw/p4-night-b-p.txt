@@ -1,0 +1,5 @@
+Generate ONE image with your image tool and save it as a PNG file in the current directory named night-b-p.png. Aspect ratio 9:19.5 portrait (phone wallpaper), as high resolution as the tool allows. Do not ask questions, do not generate more than one image.
+
+Subject: a young developer seen from behind, small in the frame, sitting at a simple wooden desk by a big open window at night, vertical composition: the window in the upper half shows telephone poles, sagging power lines and low rooftops of a quiet Japanese residential street with a few lit windows; the figure, desk, laptop with a softly glowing screen and a desk lamp below. The bottom fifth is calm and plain (UI will overlay it). Only that one person.
+
+Style: loose expressive ink-brush manga sketch, gestural black ink strokes on off-white paper, soft flat gray wash, very little ink splatter, calm and quiet mood, monochrome, line weight variation, lots of empty paper, no screentone, no color, no text, no signature, no watermark.

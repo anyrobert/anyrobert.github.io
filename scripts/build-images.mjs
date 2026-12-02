@@ -10,8 +10,6 @@ const IMAGES = [
   { name: "scene-ink-p", widths: [640, 960, 1280] },
   { name: "scene-night", widths: [640, 960, 1280, 1920, 2560] },
   { name: "scene-night-p", widths: [640, 960, 1280] },
-  { name: "card-home", widths: [400, 800] },
-  { name: "card-blog", widths: [400, 800] },
 ];
 
 const OG = { file: "scene-ink.jpg", out: "og.jpg", width: 1200, height: 630 };

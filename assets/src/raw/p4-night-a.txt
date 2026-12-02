@@ -1,0 +1,5 @@
+Generate ONE image with your image tool and save it as a PNG file in the current directory named night-a.png. Aspect ratio 16:9 landscape, as high resolution as the tool allows. Do not ask questions, do not generate more than one image.
+
+Subject: a small quiet room at night seen from inside: a simple wooden desk under a big open window, a laptop with a softly glowing screen, a desk lamp, a mug and a few books. Through the window the same quiet Japanese residential street with telephone poles, sagging power lines and low rooftops, a few lit windows in the distance. The desk sits in the right half of the frame; the bottom fifth is calm and plain (UI will overlay it). No people.
+
+Style: loose expressive ink-brush manga sketch, gestural black ink strokes on off-white paper, soft flat gray wash, very little ink splatter, calm and quiet mood, monochrome, line weight variation, lots of empty paper, no screentone, no color, no text, no signature, no watermark.

@@ -1,0 +1,5 @@
+Generate ONE image with your image tool and save it as a PNG file in the current directory named night-b.png. Aspect ratio 16:9 landscape, as high resolution as the tool allows. Do not ask questions, do not generate more than one image.
+
+Subject: a young developer seen from behind, small in the frame, sitting at a simple wooden desk by a big open window at night, a laptop with a softly glowing screen, a desk lamp, a mug. Through the window a quiet Japanese residential street with telephone poles, sagging power lines and low rooftops, a few lit windows. The figure and desk sit in the right half of the frame; the bottom fifth is calm and plain (UI will overlay it). Only that one person.
+
+Style: loose expressive ink-brush manga sketch, gestural black ink strokes on off-white paper, soft flat gray wash, very little ink splatter, calm and quiet mood, monochrome, line weight variation, lots of empty paper, no screentone, no color, no text, no signature, no watermark.

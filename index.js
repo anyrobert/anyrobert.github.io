@@ -5,7 +5,7 @@ const dots = document.getElementById("dots");
 const dotButtons = [...dots.querySelectorAll("button")];
 const fab = document.getElementById("fab");
 const menu = document.getElementById("menu");
-const cards = document.getElementById("cards");
+const links = document.getElementById("links");
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 let open = false;
@@ -101,15 +101,15 @@ const rubber = (d) => 90 * (1 - Math.exp(-d / 180));
 const render = (y) => {
   const p = clamp(-y / sheetHeight, 0, 1);
   sheet.style.transform = `translate3d(0, ${y}px, 0)`;
-  cards.style.transform = `translate3d(0, ${(1 - p) * 32}px, 0) scale(${0.96 + 0.04 * p})`;
-  cards.style.opacity = String(p);
+  links.style.transform = `translate3d(0, ${(1 - p) * 32}px, 0) scale(${0.96 + 0.04 * p})`;
+  links.style.opacity = String(p);
   dots.style.opacity = String(1 - p);
 };
 
 const clearInline = () => {
   sheet.style.removeProperty("transform");
-  cards.style.removeProperty("transform");
-  cards.style.removeProperty("opacity");
+  links.style.removeProperty("transform");
+  links.style.removeProperty("opacity");
   dots.style.removeProperty("opacity");
 };
 

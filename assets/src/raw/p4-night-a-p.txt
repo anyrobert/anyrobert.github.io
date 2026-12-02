@@ -1,0 +1,5 @@
+Generate ONE image with your image tool and save it as a PNG file in the current directory named night-a-p.png. Aspect ratio 9:19.5 portrait (phone wallpaper), as high resolution as the tool allows. Do not ask questions, do not generate more than one image.
+
+Subject: a small quiet room at night seen from inside, vertical composition: a big open window in the upper half showing telephone poles, sagging power lines and low rooftops of a quiet Japanese residential street with a few lit windows; below it a simple wooden desk with a laptop with a softly glowing screen, a desk lamp and a mug. The bottom fifth is calm and plain (UI will overlay it). No people.
+
+Style: loose expressive ink-brush manga sketch, gestural black ink strokes on off-white paper, soft flat gray wash, very little ink splatter, calm and quiet mood, monochrome, line weight variation, lots of empty paper, no screentone, no color, no text, no signature, no watermark.
